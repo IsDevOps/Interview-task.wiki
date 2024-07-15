@@ -68,9 +68,9 @@ This repository contains code to provision a GKE cluster and a Cloud SQL instanc
 
 2. Add the required secrets to your GitHub repository:
     - `GCP_PROJECT_ID`
-    - `GCP_SA_KEY`
+    - `GCP_SERVICE_KEY`
     - `GKE_CLUSTER_NAME`
-    - `GCP_ZONE`
+    - `GCP_REGION`
     - `KUBECONFIG_CONTENT`
     - `GCS_BUCKET`
 
@@ -83,7 +83,7 @@ This repository contains code to provision a GKE cluster and a Cloud SQL instanc
 
 ## Deployment
 
-The GitHub Actions workflow will automatically deploy the Flask application to the GKE cluster whenever you push changes to the `main` branch.
+The GitHub Actions workflow will automatically deploy the Flask application to the GKE cluster whenever you push changes to the `master` branch.
 
 ## Helm Chart Details
 
