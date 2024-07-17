@@ -82,7 +82,7 @@ This repository contains code to provision a GKE cluster and a Cloud SQL instanc
     ```
 
 ## Deployment
-
+If you want to use my state.tf file, terraform.tfvars, run ``./tscript.sh`` on the root directory
 The GitHub Actions workflow will automatically deploy the Flask application to the GKE cluster whenever you push changes to the `master` branch.
 
 ## Helm Chart Details
